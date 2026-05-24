@@ -1,13 +1,8 @@
-local Roact = require(game.ReplicatedStorage.Roact)
-local location = game.Players.LocalPlayer.PlayerGui
-local interface = Roact.createElement("ScreenGui",{
-	Name = "interface",
-},
-{label = Roact.createElement("TextLabel",
-	{
-		Name = "label",
-		Text = "test123",
-		TextScaled = true,
-		AutomaticSize = "XY"
-	})})
-local handle = Roact.mount(interface, location, "gui")
+local mainGui = Instance.new("ScreenGui")
+mainGui.Name = "gui"
+local textLabel = Instance.new("TextLabel")
+textLabel.Text = "test123"
+textLabel.TextScaled = true
+textLabel.AutomaticSize = Enum.AutomaticSize.XY
+textLabel.Parent = mainGui
+return mainGui
